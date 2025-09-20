@@ -1,0 +1,14 @@
+{
+  "title": "7_Melanogaster_2024_3_7-mantisplace",
+  "species": "MELANOGASTER",
+  "startDate": "2024-03-07",
+  "duration": 27,
+  "eventList": [
+    { "day": 0, "date": "2024-03-07", "estimate": false, "population": 500, "event": "SEEDED" },
+    { "day": 6, "date": "2024-03-13", "estimate": false, "event": "LARVAE" },
+    { "day": 11, "date": "2024-03-18", "estimate": false, "event": "COCOON" },
+    { "day": 15, "date": "2024-03-22", "estimate": false, "fed": 50, "event": "HATCH" },
+    { "day": 23, "date": "2024-03-30", "estimate": false, "fed": 15 },
+    { "day": 27, "date": "2024-04-03", "estimate": false, "population": 0, "fed": 20, "event": "END" }
+  ]
+}

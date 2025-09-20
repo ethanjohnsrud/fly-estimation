@@ -1,0 +1,21 @@
+{
+  "title": "5_Melanogaster_2023_8_14",
+  "species": "MELANOGASTER",
+  "startDate": "2023-08-14",
+  "duration": 90,
+  "eventList": [
+    { "day": 0, "date": "2023-08-14", "estimate": false, "population": 30, "event": "SEEDED" },
+    { "day": 3, "date": "2023-08-17", "estimate": false, "fed": 20 },
+    { "day": 5, "date": "2023-08-19", "estimate": false, "event": "LARVAE" },
+    { "day": 10, "date": "2023-08-24", "estimate": false, "population": 100, "event": "HATCH" },
+    { "day": 12, "date": "2023-08-26", "estimate": false, "population": 500 },
+    { "day": 18, "date": "2023-09-01", "estimate": false, "population": 0, "fed": 50, "event": "END_DRY" },
+    { "day": 19, "date": "2023-09-02", "estimate": false, "event": "LARVAE" },
+    { "day": 27, "date": "2023-09-10", "estimate": false, "population": 15 },
+    { "day": 53, "date": "2023-10-06", "estimate": false, "population": 70, "fed": 70 },
+    { "day": 64, "date": "2023-10-13", "estimate": false, "population": 0, "fed": 150, "event": "REHYDRATE" },
+    { "day": 77, "date": "2023-10-29", "estimate": false, "population": 200, "event": "HATCH" },
+    { "day": 88, "date": "2023-11-05", "estimate": false, "population": 300 },
+    { "day": 90, "date": "2023-11-11", "estimate": false, "population": 0, "event": "END_DRY" }
+  ]
+}

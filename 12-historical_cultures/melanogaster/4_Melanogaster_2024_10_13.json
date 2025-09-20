@@ -1,0 +1,21 @@
+{
+  "title": "4_Melanogaster_2024_10_13",
+  "species": "MELANOGASTER",
+  "startDate": "2024-10-13",
+  "duration": 72,
+  "eventList": [
+    { "day": 0, "date": "2024-10-13", "estimate": false, "population": 50, "event": "SEEDED" },
+    { "day": 7, "date": "2024-10-20", "estimate": false, "event": "LARVAE" },
+    { "day": 12, "date": "2024-10-25", "estimate": false, "population": 200, "event": "HATCH" },
+    { "day": 19, "date": "2024-11-01", "estimate": false, "fed": 150 },
+    { "day": 23, "date": "2024-11-05", "estimate": false, "population": 50 },
+    { "day": 25, "date": "2024-11-07", "estimate": false, "population": 0, "event": "REHYDRATE" },
+    { "day": 29, "date": "2024-11-11", "estimate": false, "population": 100 },
+    { "day": 32, "date": "2024-11-14", "estimate": false, "population": 0, "fed": 50 },
+    { "day": 36, "date": "2024-11-18", "estimate": false, "population": 75 },
+    { "day": 52, "date": "2024-12-02", "estimate": false, "population": 100 },
+    { "day": 66, "date": "2024-12-18", "estimate": false, "population": 300 },
+    { "day": 70, "date": "2024-12-22", "estimate": false, "population": 150 },
+    { "day": 71, "date": "2024-12-23", "estimate": false, "population": 0, "fed": 150, "event": "END" }
+  ]
+}

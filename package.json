@@ -1,0 +1,35 @@
+{
+  "name": "fly_estimation",
+  "version": "1.0.0",
+  "author": "Ethan Johnsrud",
+  "homepage": "https://ethanjohnsrud.com/",
+  "description": "Fruit Fly Estimation Algorithm Utility",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/fly-estimation.git"
+  },
+
+  "type": "module",
+  "main": "./0-compiled/test.mjs",
+  "exports": "./0-compiled/test.mjs",
+
+  "scripts": {
+    "clean": "rimraf 0-compiled/",
+    "build": "npm run clean && tsc",
+
+    "pretest": "npm run build",
+    "test": "node ./0-compiled/test.mjs",
+    "start": "npm run test"
+  },
+
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "rimraf": "^5.0.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}

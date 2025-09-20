@@ -1,0 +1,26 @@
+{
+  "title": "1_Melanogaster_2025_2_2",
+  "species": "MELANOGASTER",
+  "startDate": "2025-02-02",
+  "duration": 67,
+  "eventList": [
+    { "day": 0, "date": "2025-02-02", "estimate": false, "population": 300, "event": "SEEDED" },
+    { "day": 6, "date": "2025-02-08", "estimate": false, "event": "COCOON" },
+    { "day": 10, "date": "2025-02-12", "estimate": false, "fed": 200, "event": "HATCH" },
+    { "day": 15, "date": "2025-02-17", "estimate": false, "fed": 200 },
+    { "day": 23, "date": "2025-02-25", "estimate": false, "fed": 200 },
+    { "day": 26, "date": "2025-02-28", "estimate": false, "fed": 75, "event": "CLEAN" },
+    { "day": 27, "date": "2025-03-01", "estimate": false, "population": 0, "fed": 400, "event": "REHYDRATE" },
+    { "day": 31, "date": "2025-03-04", "estimate": false, "population": 15 },
+    { "day": 34, "date": "2025-03-07", "estimate": false, "population": 0, "fed": 150 },
+    { "day": 37, "date": "2025-03-10", "estimate": false, "population": 100 },
+    { "day": 40, "date": "2025-03-13", "estimate": false, "population": 50, "fed": 100 },
+    { "day": 43, "date": "2025-03-16", "estimate": false, "population": 250 },
+    { "day": 45, "date": "2025-03-18", "estimate": false, "fed": 100 },
+    { "day": 48, "date": "2025-03-22", "estimate": false, "population": 0, "fed": 50, "event": "REHYDRATE" },
+    { "day": 52, "date": "2025-03-26", "estimate": false, "population": 15 },
+    { "day": 57, "date": "2025-03-31", "estimate": false, "population": 50 },
+    { "day": 60, "date": "2025-04-03", "estimate": false, "population": 30 },
+    { "day": 67, "date": "2025-04-10", "estimate": false, "fed": 30, "event": "END_DRY" }
+  ]
+}

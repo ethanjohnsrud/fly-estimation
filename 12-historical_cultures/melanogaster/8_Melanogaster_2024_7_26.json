@@ -1,0 +1,16 @@
+{
+  "title": "8_Melanogaster_2024_7_26",
+  "species": "MELANOGASTER",
+  "startDate": "2024-07-26",
+  "duration": 29,
+  "eventList": [
+    { "day": 0, "date": "2024-07-26", "estimate": false, "population": 200, "event": "SEEDED" },
+    { "day": 6, "date": "2024-08-01", "estimate": false, "event": "COCOON" },
+    { "day": 7, "date": "2024-08-02", "estimate": false, "fed": 100 },
+    { "day": 10, "date": "2024-08-05", "estimate": false, "population": 100, "event": "HATCH" },
+    { "day": 18, "date": "2024-08-13", "estimate": false, "population": 300 },
+    { "day": 24, "date": "2024-08-19", "estimate": false, "population": 150 },
+    { "day": 27, "date": "2024-08-22", "estimate": false, "population": 200 },
+    { "day": 28, "date": "2024-08-23", "estimate": false, "population": 0, "fed": 200, "event": "END" }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "2_Melanogaster_2025_3_1",
+  "species": "MELANOGASTER",
+  "startDate": "2025-03-01",
+  "duration": 40,
+  "eventList": [
+    { "day": 0, "date": "2025-03-01", "estimate": false, "population": 200, "event": "SEEDED" },
+    { "day": 6, "date": "2025-03-07", "estimate": false, "event": "LARVAE" },
+    { "day": 9, "date": "2025-03-10", "estimate": false, "population": 70 },
+    { "day": 12, "date": "2025-03-13", "estimate": false, "population": 100, "event": "COCOON" },
+    { "day": 16, "date": "2025-03-17", "estimate": false, "population": 400, "fed": 150, "event": "HATCH"},
+    { "day": 22, "date": "2025-03-23", "estimate": false, "population": 250, "fed": 100, "event": "HATCH" },
+    { "day": 25, "date": "2025-03-26", "estimate": false, "population": 0, "fed": 75, "event": "REHYDRATE" },
+    { "day": 33, "date": "2025-04-03", "estimate": false, "population": 0, "fed": 80 },
+    { "day": 40, "date": "2025-04-10", "estimate": false, "population": 0, "fed": 10, "event": "END_DIRTY" }
+  ]
+}

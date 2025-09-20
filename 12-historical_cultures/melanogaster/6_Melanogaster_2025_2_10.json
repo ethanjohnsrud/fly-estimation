@@ -1,0 +1,16 @@
+{
+  "title": "6_Melanogaster_2025_2_10-zookeeper",
+  "species": "MELANOGASTER",
+  "startDate": "2025-02-10",
+  "duration": 46,
+  "eventList": [
+    { "day": 0, "date": "2025-02-10", "estimate": false, "population": 75, "event": "SEEDED" },
+    { "day": 7, "date": "2025-02-17", "estimate": false, "event": "LARVAE" },
+    { "day": 20, "date": "2025-03-01", "estimate": false, "fed": 200, "event": "HATCH" },
+    { "day": 25, "date": "2025-03-07", "estimate": false, "population": 300, "fed": 200 },
+    { "day": 31, "date": "2025-03-13", "estimate": false, "fed": 100 },
+    { "day": 36, "date": "2025-03-18", "estimate": false, "population": 300, "event": "HATCH" },
+    { "day": 40, "date": "2025-03-22", "estimate": false, "population": 100 },
+    { "day": 46, "date": "2025-03-28", "estimate": false, "population": 0, "fed": 10, "event": "END_DRY" }
+  ]
+}
