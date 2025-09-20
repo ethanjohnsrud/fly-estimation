@@ -1,0 +1,27 @@
+{
+  "title": "2_Hydei_2025_6_15",
+  "species": "HYDEI",
+  "startDate": "2025-06-15",
+  "duration": 65,
+  "eventList": [
+    { "day": 0,  "date": "2025-06-15", "estimate": false, "population": 300, "event": "SEEDED" },
+
+    { "day": 10, "date": "2025-06-25", "estimate": false, "fed": 200, "event": "HATCH" },
+    { "day": 15, "date": "2025-06-30", "estimate": false, "fed": 200 },
+
+    { "day": 22, "date": "2025-07-07", "estimate": false, "population": 100, "event": "LARVAE" },
+    { "day": 29, "date": "2025-07-14", "estimate": false, "population": 0,   "event": "COCOON" },
+
+    { "day": 31, "date": "2025-07-16", "estimate": false, "population": 0,   "fed": 75,  "event": "CLEAN" },
+    { "day": 32, "date": "2025-07-17", "estimate": false, "population": 50,  "fed": 200, "event": "HATCH" },
+    { "day": 34, "date": "2025-07-19", "estimate": false, "population": 150, "fed": 200 },
+    { "day": 42, "date": "2025-07-27", "estimate": false, "population": 150, "fed": 250, "event": "LARVAE" },
+
+    { "day": 48, "date": "2025-08-02", "estimate": false, "population": 0,   "event": "COCOON" },
+    { "day": 53, "date": "2025-08-07", "estimate": false, "population": 200, "fed": 150, "event": "HATCH" },
+    { "day": 58, "date": "2025-08-12", "estimate": false, "population": 0,   "fed": 100 },
+    { "day": 63, "date": "2025-08-17", "estimate": false, "population": 10 },
+
+    { "day": 65, "date": "2025-08-19", "estimate": false, "population": 0,   "event": "END" }
+  ]
+}

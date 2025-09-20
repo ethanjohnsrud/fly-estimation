@@ -2,7 +2,7 @@ import { FLY_SPECIES } from "./types.mjs";
 
 export const ADULT_LIFESPAN = {
     [FLY_SPECIES.MELANOGASTER]: 20,
-    [FLY_SPECIES.HYEDIA]: 15,
+    [FLY_SPECIES.HYDEI]: 15,
 }
 
 // Reverse Feeding is suppressed for these days as linear percent coming up

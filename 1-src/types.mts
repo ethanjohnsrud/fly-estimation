@@ -2,7 +2,7 @@
 
 export enum FLY_SPECIES {
     MELANOGASTER = 'MELANOGASTER',
-    HYEDIA = 'HYEDIA',
+    HYDEI = 'HYDEI',
 }
 
 

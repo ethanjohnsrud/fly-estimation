@@ -9,7 +9,7 @@ export class HistoricalDayEstimation {
 
     populationEstimated: boolean;
     initialPopulation: number = 0;
-    populationAdjustmentList: [number, string][] = []; //Amount & Reason
+    populationAdjustmentList: [number, string][] = []; //[Amount & Reason] End of Day after Feeding
 
     // Back-reference to the full timeline
     timeline?: HistoricalDayEstimation[];
@@ -23,7 +23,7 @@ export class HistoricalDayEstimation {
         this.event = dayData.event;
 
         if(dayData.population !== undefined) {
-            this.initialPopulation = dayData.population;
+            this.initialPopulation = dayData.population + (dayData.fed ?? 0);
             this.addPopulationAdjustment(dayData.population, 'Initial Recorded');
         }
 

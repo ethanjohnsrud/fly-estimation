@@ -1,0 +1,19 @@
+{
+  "title": "4_Hydei_2024_10_22",
+  "species": "HYDEI",
+  "startDate": "2024-10-22",
+  "duration": 34,
+  "eventList": [
+    { "day": 0,  "date": "2024-10-22", "estimate": false, "population": 400, "event": "SEEDED" },
+
+    { "day": 6,  "date": "2024-10-28", "estimate": false, "population": 200, "fed": 100 },
+    { "day": 8,  "date": "2024-10-30", "estimate": false, "population": 200, "fed": 50 },
+    { "day": 11, "date": "2024-11-02", "estimate": false, "population": 75,  "fed": 100 },
+    { "day": 14, "date": "2024-11-05", "estimate": false, "fed": 50 },
+
+    { "day": 17, "date": "2024-11-08", "estimate": false, "population": 0, "event": "REHYDRATE" },
+
+    { "day": 26, "date": "2024-11-17", "estimate": false, "population": 0, "fed": 50 },
+    { "day": 34, "date": "2024-11-25", "estimate": false, "population": 0, "fed": 50 }
+  ]
+}

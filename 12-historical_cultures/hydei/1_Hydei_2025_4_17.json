@@ -1,0 +1,28 @@
+{
+  "title": "Hydei_2025_4_17",
+  "species": "HYDEI",
+  "startDate": "2025-04-17",
+  "duration": 60,
+  "eventList": [
+    { "day": 0,  "date": "2025-04-17", "estimate": false, "event": "SEEDED", "population": 125 },
+
+    { "day": 5,  "date": "2025-04-22", "estimate": false, "population": 75, "fed": 50 },
+    { "day": 8,  "date": "2025-04-25", "estimate": false, "population": 25, "fed": 50 },
+    { "day": 14, "date": "2025-05-01", "estimate": false, "event": "LARVAE", "population": 0, "fed": 25 },
+    { "day": 16, "date": "2025-05-03", "estimate": false, "event": "COCOON", "population": 0 },
+
+    { "day": 19, "date": "2025-05-06", "estimate": false, "event": "HATCH", "population": 50, "fed": 50 },
+    { "day": 22, "date": "2025-05-09", "estimate": false, "population": 150, "fed": 150 },
+    { "day": 25, "date": "2025-05-12", "estimate": false, "population": 200, "fed": 200 },
+    { "day": 27, "date": "2025-05-14", "estimate": false, "population": 200, "fed": 200 },
+
+    { "day": 30, "date": "2025-05-17", "estimate": false, "population": 150, "fed": 100 },
+    { "day": 33, "date": "2025-05-20", "estimate": false, "population": 100, "fed": 175 },
+    { "day": 35, "date": "2025-05-22", "estimate": false, "population": 0, "fed": 125, "event": "REHYDRATE" },
+
+    { "day": 46, "date": "2025-06-02", "estimate": false, "population": 0, "fed": 50 },
+    { "day": 51, "date": "2025-06-07", "estimate": false, "population": 15, "fed": 60, "event": "REHYDRATE" },
+
+    { "day": 60, "date": "2025-06-16", "estimate": false, "population": 0, "event": "END" }
+  ]
+}

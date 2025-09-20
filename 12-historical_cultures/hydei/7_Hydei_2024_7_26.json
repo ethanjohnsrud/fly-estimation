@@ -1,0 +1,14 @@
+{
+  "title": "7_Hydei_2024_7_26",
+  "species": "HYDEI",
+  "startDate": "2024-07-26",
+  "duration": 27,
+  "eventList": [
+    { "day": 0,  "date": "2024-07-26", "estimate": false, "event": "LARVAE" },
+    { "day": 6,  "date": "2024-08-01", "estimate": false, "population": 30,  "event": "HATCH" },
+    { "day": 10, "date": "2024-08-05", "estimate": false, "population": 150, "fed": 75 },
+    { "day": 18, "date": "2024-08-13", "estimate": false, "population": 300, "fed": 200 },
+    { "day": 24, "date": "2024-08-19", "estimate": false, "population": 125, "fed": 125 },
+    { "day": 27, "date": "2024-08-22", "estimate": false, "population": 150 }
+  ]
+}

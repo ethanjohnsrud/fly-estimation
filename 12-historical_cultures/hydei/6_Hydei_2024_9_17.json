@@ -1,0 +1,27 @@
+{
+  "title": "6_Hydei_2024_9_17",
+  "species": "HYDEI",
+  "startDate": "2024-09-17",
+  "duration": 69,
+  "eventList": [
+    { "day": 0,  "date": "2024-09-17", "estimate": false, "population": 400, "event": "LARVAE" },
+
+    { "day": 6,  "date": "2024-09-23", "estimate": false, "population": 15,  "event": "COCOON" },
+    { "day": 8,  "date": "2024-09-25", "estimate": false, "population": 150 },
+    { "day": 13, "date": "2024-09-30", "estimate": false, "population": 300 },
+
+    { "day": 21, "date": "2024-10-08", "estimate": false, "population": 150, "fed": 100 },
+    { "day": 23, "date": "2024-10-10", "estimate": false, "population": 100, "fed": 50, "event": "LARVAE" },
+    { "day": 27, "date": "2024-10-14", "estimate": false, "population": 25,  "fed": 25 },
+    { "day": 31, "date": "2024-10-18", "estimate": false, "population": 200 },
+    { "day": 34, "date": "2024-10-21", "estimate": false, "population": 250, "fed": 100 },
+    { "day": 35, "date": "2024-10-22", "estimate": false, "population": 0 },
+
+    { "day": 43, "date": "2024-10-30", "estimate": false, "population": 15 },
+    { "day": 52, "date": "2024-11-08", "estimate": false, "population": 0 },
+    { "day": 61, "date": "2024-11-17", "estimate": false, "population": 150 },
+    { "day": 65, "date": "2024-11-21", "estimate": false, "fed": 75 },
+
+    { "day": 69, "date": "2024-11-25", "estimate": false, "population": 0, "fed": 25, "event": "END_DIRTY" }
+  ]
+}
