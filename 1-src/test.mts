@@ -2,8 +2,8 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
-import { cleanCulture } from './1-clean_data/clean.mjs';
-import { HistoricalDayEstimation } from './1-clean_data/HistoricalDayEstimation.mjs';
+import { cleanCulture } from './1-clean_data/clean-culture-steps.mjs';
+import { Day } from './1-clean_data/Day.mjs';
 import { HistoricalDay, FLY_EVENT, HistoricalCulture } from './types.mjs';
 
 // Global path variables
@@ -23,7 +23,7 @@ const importCultureFromFile = (fileName: string):HistoricalCulture => {
 export const exportCultureComparisonCSV = (
     fileName: string,
     culture: HistoricalCulture,
-    estimatedCulture: HistoricalDayEstimation[]
+    estimatedCulture: Day[]
 ) => {
     const histMap = new Map<number, HistoricalDay>();
     (culture.eventList || []).forEach(d => histMap.set(d.day, d));
@@ -33,14 +33,14 @@ export const exportCultureComparisonCSV = (
     const csvLines = ['Day, H_Linear, H_Cumulative, Estimated'];
     for(let day = 0; day < estimatedCulture.length; day++) {
         const histDay:HistoricalDay|undefined = histMap.get(day);
-        const cleanedDay:HistoricalDayEstimation = estimatedCulture[day];
+        const cleanedDay:Day = estimatedCulture[day];
 
         cumulativePopulation += histDay?.fed ?? 0;
         cumulativePopulation = Math.max(histDay?.population ?? 0, cumulativePopulation);
 
         let linearHistoricalPop = 0;
-        const lastRecordDay:HistoricalDayEstimation|undefined = cleanedDay.populationEstimated ? cleanedDay.previousHistoricalRecord() : cleanedDay;
-        const nextRecordDay:HistoricalDayEstimation|undefined = cleanedDay.nextHistoricalRecord();
+        const lastRecordDay:Day|undefined = cleanedDay.populationEstimated ? cleanedDay.previousHistoricalRecord() : cleanedDay;
+        const nextRecordDay:Day|undefined = cleanedDay.nextHistoricalRecord();
         if(lastRecordDay && nextRecordDay) {
             const lastTotalPop = lastRecordDay.initialPopulation + lastRecordDay.fed;
             const nextTotalPop = nextRecordDay.initialPopulation + nextRecordDay.fed;
@@ -78,7 +78,7 @@ export const test = () => {
         const culture: HistoricalCulture = importCultureFromFile(file);
 
         // 4️⃣ Clean culture: fill timeline, reverse feeding, adjustments
-        const cleanedDays: HistoricalDayEstimation[] = cleanCulture(culture);
+        const cleanedDays: Day[] = cleanCulture(culture);
 
         // 5️⃣ Export comparison CSV
         exportCultureComparisonCSV(file, culture, cleanedDays);

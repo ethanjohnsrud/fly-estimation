@@ -24,6 +24,13 @@ export enum FLY_EVENT {
     END = 'END',
 }
 
+
+export enum CULTURE_TYPE {
+    HISTORICAL = 'HISTORICAL',     //Historical Import & Gap Estimation
+    TRAINED = 'TRAINED',           //Combined Estimation (Full Population)
+    PREDICTIVE = 'PREDICTIVE'      //Start Historical & Applied Trained to predict future
+}
+
 //Historical Recording
 export interface HistoricalCulture {
     title: string;
